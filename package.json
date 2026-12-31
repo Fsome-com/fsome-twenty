@@ -1,0 +1,38 @@
+{
+  "name": "@fsome/twenty",
+  "version": "1.0.0",
+  "description": "Enrich people and companies in Twenty with FSOME data",
+  "license": "MIT",
+  "author": "FSOME Team <support@fsome.com>",
+  "homepage": "https://fsome.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fsome-com/fsome-twenty.git"
+  },
+  "bugs": {
+    "email": "support@fsome.com"
+  },
+  "engines": {
+    "node": ">=22",
+    "twenty": ">=2.57.0"
+  },
+  "keywords": [
+    "twenty-app",
+    "fsome",
+    "enrichment"
+  ],
+  "type": "module",
+  "scripts": {
+    "twenty": "twenty",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "twenty-client-sdk": "^2.77.0",
+    "twenty-sdk": "^2.77.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  },
+  "packageManager": "yarn@4.13.0"
+}
