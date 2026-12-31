@@ -15,6 +15,7 @@ jobs:
         with:
           node-version: 26
           registry-url: https://registry.npmjs.org
+          package-manager-cache: false # corepack turns on the right Yarn below
       - name: The tag and package.json must name the same version
         run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
       - run: npm install -g corepack twenty@2.77.0 && corepack enable
